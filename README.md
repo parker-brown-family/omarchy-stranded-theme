@@ -2,7 +2,7 @@
 
 A face in the rain, and a gust that lifts her hair. Night blue with one cold light, a dark Omarchy theme.
 
-![The Stranded theme: a terminal and a window in its colours over its first wallpaper](preview.png)
+![The Stranded wallpaper: a face in the rain](backgrounds/1-face-in-the-rain.jpg)
 
 ## Install
 
