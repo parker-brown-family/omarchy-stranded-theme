@@ -1,8 +1,8 @@
 # Stranded
 
-A face in the rain, and a gust that lifts her hair. Night blue with one cold light, a dark Omarchy theme.
+Her black hair opens like ink in dark blue mist, and her eyes open last. Night blue with one cold light, a dark Omarchy theme.
 
-![The Stranded wallpaper: a face in the rain](backgrounds/1-face-in-the-rain.jpg)
+![The Stranded wallpaper: a pale woman with bright blue eyes inside a wide ring of her own black hair](backgrounds/1-a-ring-of-hair.jpg)
 
 ## Install
 
@@ -32,12 +32,12 @@ Every app's colours come from [`colors.toml`](colors.toml) through Omarchy's own
 
 ## Backgrounds
 
-- Face in the rain.
-- Hair between two towns.
+- A ring of hair. Her hair spreads into a ring around her and she looks at you.
+- Looking up. Something hurts, and slowly lets her go.
 
-2 of them open with a short film that ends on the still picture.
+Both open with a short film, eight and ten seconds long, that ends on the still picture.
 
-The face was painted on a laptop with Qwen-Image and moved with LTX-Video, both open models. The hair between the two towns was modelled and rendered in Blender.
+She was painted on a laptop with Qwen-Image and moved with LTX-Video, both open models. The films were made in flat teal water, and the mist was put in behind her afterwards.
 
 ## Licence
 
