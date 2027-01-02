@@ -34,10 +34,11 @@ Every app's colours come from [`colors.toml`](colors.toml) through Omarchy's own
 
 - A ring of hair. Her hair spreads into a ring around her and she looks at you.
 - Looking up. Something hurts, and slowly lets her go.
+- The double city. One town stands on the ground and the other hangs from the sky, and her hair joins them.
 
-Both open with a short film, eight and ten seconds long, that ends on the still picture.
+Each opens with a short film, seven to ten seconds long, that ends on the still picture.
 
-She was painted on a laptop with Qwen-Image and moved with LTX-Video, both open models. The films were made in flat teal water, and the mist was put in behind her afterwards.
+She was painted on a laptop with Qwen-Image and moved with LTX-Video, both open models. The films were made in flat teal water, and the mist was put in behind her afterwards. The double city was modelled and rendered in Blender.
 
 ## Licence
 
